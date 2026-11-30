@@ -116,3 +116,17 @@ int main()
 
     return 0;
 }
+Enter number of cities: 4
+
+Enter cost matrix:
+0 10 15 20
+10 0 35 25
+15 35 0 30
+20 25 30 0
+Optimal Tour: 0 -> 1 -> 3 -> 2 -> 0
+Optimal Cost = 80
+
+Approximate Tour: 0 -> 1 -> 3 -> 2 -> 0
+Approximate Cost = 80
+
+Approximation Error = 0.00%
